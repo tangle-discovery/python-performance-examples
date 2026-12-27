@@ -1,0 +1,1 @@
+{"schema":"python-performance-examples.v1","tasks":{"framed-digest":{"module":"hashlib_candidate.py"},"token-scan":{"module":"lexer_candidate.py"},"category-totals":{"module":"agg_candidate.py"}}}
